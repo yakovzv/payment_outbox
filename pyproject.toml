@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "payment-service"
-version = "0.1.0"
+version = "1.0.0"
 description = "Async payment microservice with Outbox pattern and RabbitMQ"
 authors = []
 readme = "README.md"

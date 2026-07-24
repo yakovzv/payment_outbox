@@ -9,7 +9,7 @@ from fastapi import FastAPI
 from faststream.rabbit import RabbitBroker, RabbitExchange, RabbitQueue
 from faststream.rabbit.schemas import ExchangeType
 
-from app.api.payments import router as payments_router
+from app.routes.payments import router as payments_router
 from app.config import settings
 from app.outbox.publisher import run_outbox_publisher
 
